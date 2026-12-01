@@ -1,0 +1,168 @@
+[
+  {
+    "pmid": "42971230",
+    "title": "Estimated global treatment costs for 31 cancer types by stage, year, and follow-up period: a systematic review and modelling study.",
+    "abstract": "BACKGROUND: Cancer is a growing health and economic burden worldwide, yet comprehensive global estimates of cancer treatment costs are sparse. Such data are crucial for economic evaluations to inform policy making and practice to improve cancer control and outcomes. We aimed to synthesise available estimates of direct cancer treatment costs by stage, year, and follow-up period and predict global cancer treatment costs. METHODS: In this systematic review and modelling study, we extracted estimates of cancer treatment costs (ie, direct treatment costs only) from the medical literature, screening 25 896 studies, of which 196 were included in our final dataset, covering 31 cancer types across 44 countries. Costs were standardised as a ratio of country GDP per capita and adjusted for follow-up period. We used a Bayesian hierarchical model to synthesise the estimates as a function of GDP per capita, accounting for cancer type, stage (I-IV), year of diagnosis, and follow-up period. We then estimated global and regional treatment costs (overall and by cancer type) in US$ 2022 based on the latest available incidence data from GLOBOCAN. This study is registered on PROSPERO (#CRD420251138446). FINDINGS: Globally, total 10-year treatment costs for newly diagnosed cancers in 2022 were estimated to be $771·48 billion (95% UI 719·99-823·81), with breast cancer being the largest driver of costs ($96·07 billion [80·78-109·43]), followed by leukaemia ($86·11 billion [80·36-94·87]) and lung cancer ($84·36 billion [73·18-95·28]). North America and Europe accounted for 64% of total costs, but only 36% of diagnosed cancer cases. Mean costs per diagnosed patient were $38 650 (95% UI 36 070-41 280) globally, ranging from $3380 (95% UI 2960-3820) in eastern Africa to $93 600 (95% UI 87 170-100 150) in North America. As a ratio of GDP per capita, treatment costs declined with increasing GDP per capita (from 3·16 [95% UI 2·61-3·81] at $500 GDP per capita to 1·36 [1·07-1·70] at $100 000 GDP per capita), especially for stage IV cancers, which declined from 8·06 (6·57-9·61) at $500 GDP per capita to 4·53 (3·48-5·83) at $100 000 GDP per capita. Cancer types with the highest mean cost ratios were bone cancer (6·27 [95% UI 2·45-11·73]), leukaemia (6·16 [5·59-7·01]), and multiple myeloma (5·74 [3·78-6·74]). Treatment costs remained stable over time by year of diagnosis for stage I-II cancers, but steadily increased for stage III cancers, and rose substantially for stage IV cancers. INTERPRETATION: These cost estimates provide new important data for economic evaluations, which can support expenditure planning, priority setting, and policy making to help guide strategic investment and resource allocations to improve cancer care and outcomes across different settings. FUNDING: Harvard T.H. Chan School of Public Health.",
+    "journal": "Lancet Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Systematic Review"
+    ],
+    "authors": "Zachary J Ward, John T Figi, Che L Reddy, et al.",
+    "keywords": [
+      "Humans",
+      "Neoplasms",
+      "Health Care Costs",
+      "Neoplasm Staging",
+      "Models, Economic",
+      "Global Health",
+      "Bayes Theorem",
+      "Follow-Up Studies"
+    ],
+    "doi": "10.1016/S1470-2045(26)00388-8",
+    "source": "core",
+    "journal_if": 41.6,
+    "journal_quartile": "Q1",
+    "highlight_score": 130,
+    "chinese_conclusion": "本研究系统综述了31种癌症类型的全球治疗成本，估计2022年新诊断癌症的10年总治疗成本为7714.8亿美元，其中肺癌成本为843.6亿美元，为卫生经济学评价和政策制定提供了重要数据。",
+    "pathology": "Other",
+    "treatment_tags": [],
+    "chinese_keywords": [
+      "癌症治疗成本",
+      "全球健康",
+      "分期",
+      "经济模型",
+      "随访"
+    ]
+  },
+  {
+    "pmid": "42607282",
+    "title": "Therapy for Stage IV Non-Small Cell Lung Cancer With Driver Alterations: ASCO Living Guideline, Version 2026.3.3.",
+    "abstract": "[Box: see text]Living guidelines are developed for selected topic areas with rapidly evolving evidence that drives frequent change in recommended clinical practice. Living guidelines are updated on a regular schedule by a standing expert panel that systematically reviews the health literature on a continuous basis, as described in the ASCO Guidelines Methodology Manual. ASCO Living Guidelines follow the ASCO Conflict of Interest Policy Implementation for Clinical Practice Guidelines. Living Guidelines and updates are not intended to substitute for independent professional judgment of the treating clinician and do not account for individual variation among patients. See appendix for disclaimers and other important information (Appendix 1 and Appendix 2, online only). Updates are published regularly and can be found on the ASCO Publications website.",
+    "journal": "J Clin Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Practice Guideline"
+    ],
+    "authors": "Paul Wheatley-Price, Nofisat Ismaila, Antonio Calles Blanco, et al.",
+    "keywords": [
+      "Humans",
+      "Lung Neoplasms",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Neoplasm Staging",
+      "Practice Guidelines as Topic"
+    ],
+    "doi": "10.1200/JCO-26-01958",
+    "source": "core",
+    "journal_if": 42.1,
+    "journal_quartile": "Q1",
+    "highlight_score": 130,
+    "chinese_conclusion": "本指南为伴驱动基因改变的IV期非小细胞肺癌的治疗提供了动态更新的循证建议，旨在指导临床实践。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "targeted therapy"
+    ],
+    "chinese_keywords": [
+      "非小细胞肺癌",
+      "驱动基因改变",
+      "IV期",
+      "临床实践指南"
+    ]
+  },
+  {
+    "pmid": "42950173",
+    "title": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non-Small Cell Lung Cancer.",
+    "abstract": "PURPOSE: Stereotactic body radiotherapy (SBRT) is standard of care for inoperable stage I or II non-small cell lung cancer (NSCLC). KEYNOTE-867 (ClinicalTrials.gov identifier: NCT03924869) evaluated the addition of pembrolizumab to SBRT in participants diagnosed with stage I or II NSCLC that was inoperable or in participants who refused surgery. METHODS: Adults with untreated, stage I or II (T1 to limited T3, N0, M0) NSCLC (AJCC 8th edition) that was inoperable, or adults who refused surgery, were randomly assigned 1:1 to thoracic SBRT to primary tumors for ≤2 weeks concomitantly with pembrolizumab 200 mg or placebo once every 3 weeks for ≤17 cycles. The primary end point was event-free survival (EFS) by blinded independent central review. RESULTS: A total of 448 participants were randomly assigned to SBRT plus pembrolizumab (n = 227) or SBRT plus placebo (n = 221). The median time from random assignment to the data cutoff date (June 11, 2024) for the prespecified first interim analysis was 20.6 (range, 1.3-56.8) months. The median EFS (95% CI) was 31.2 (22.5 to 39.1) months and 28.3 (19.8 to 33.1) months for the pembrolizumab and placebo arms, respectively (hazard ratio, 0.92 [95% CI, 0.69 to 1.24]; P = .2932). Among participants who received ≥1 dose of study treatment, grade 3-5 treatment-related adverse events (AEs) occurred in 46/226 (20.4%) participants in the pembrolizumab arm and 8/218 (3.7%) participants in the placebo arm. There were five treatment-related deaths all of which occurred in the pembrolizumab arm (2.2%). CONCLUSION: The addition of pembrolizumab to SBRT did not improve EFS and was associated with a higher incidence of treatment-related AEs compared with SBRT alone in participants with inoperable stage I or II NSCLC. Based on the benefit-risk profile, the KEYNOTE-867 trial was prematurely stopped, and all study treatment was discontinued.",
+    "journal": "J Clin Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase III",
+      "Multicenter Study"
+    ],
+    "authors": "Salma K Jabbour, Szabolcs Sótér, Michael Eaton, et al.",
+    "keywords": [
+      "Humans",
+      "Antibodies, Monoclonal, Humanized",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Female",
+      "Lung Neoplasms",
+      "Radiosurgery",
+      "Aged",
+      "Male",
+      "Double-Blind Method",
+      "Middle Aged",
+      "Neoplasm Staging",
+      "Aged, 80 and over",
+      "Antineoplastic Agents, Immunological",
+      "Adult"
+    ],
+    "doi": "10.1200/JCO-26-00404",
+    "source": "core",
+    "journal_if": 42.1,
+    "journal_quartile": "Q1",
+    "highlight_score": 120,
+    "chinese_conclusion": "KEYNOTE-867研究显示，在不可手术的I或II期非小细胞肺癌患者中，SBRT联合帕博利珠单抗相较于SBRT联合安慰剂未能改善无事件生存期，且治疗相关不良事件发生率更高，因此试验提前终止。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "immunotherapy",
+      "radiotherapy"
+    ],
+    "chinese_keywords": [
+      "立体定向体部放疗",
+      "帕博利珠单抗",
+      "早期非小细胞肺癌",
+      "随机对照试验",
+      "无事件生存期"
+    ]
+  },
+  {
+    "pmid": "42462186",
+    "title": "Durvalumab With Radiation Therapy in Patients With Inoperable Locally Advanced Non-Small Cell Lung Cancer Ineligible for Concurrent Chemoradiotherapy (DART).",
+    "abstract": "PURPOSE: Concurrent platinum-based chemotherapy and radiation therapy (cCRT) followed by consolidative durvalumab is the standard of care (SoC) for fit patients with inoperable, locally advanced non-small cell lung cancer (LA-NSCLC). However, no SoC exists for patients who are cCRT-ineligible because of age, comorbidities, or frailty. Here, we investigated the efficacy and adverse events (AEs) of concurrent and consolidative durvalumab with definitive radiation therapy (RT) without chemotherapy. METHODS: In this multicenter, single-arm, prospective phase II study, patients received conventionally fractionated RT plus concurrent and consolidative durvalumab (1,500 mg fixed dose once every 4 weeks) for up to 12 months. The primary end point was 2-year progression-free survival (PFS) of 36% compared with historical results of 20% with sequential CRT (86% power). Additional end points included overall survival (OS) and cancer-specific survival (CSS). RESULTS: Fifty-eight patients (median age 82 years [IQR, 76-86]; 16 [28%] PD-L1-negative; eight [14%] Eastern Cooperative Oncology Group [ECOG] score 2; 46 [79%] ECOG score 1; four [7%] ECOG score 0) were treated per protocol. The study met its primary end point with a 2-year PFS of 39% (one-sided CI, 29 to 100) and a 2-year OS of 54%. Better performance status and PD-L1 positivity were associated with improved PFS; better ECOG was associated with improved OS; PD-L1 positivity was associated with better CSS. Grade 3/4 treatment-related AEs occurred in 12 (21%) patients. Grade 5 AEs occurred in four (7%) patients (radiation pneumonitis (n = 2) and cardiac arrest (n = 2)). Durvalumab was discontinued early because of AEs in 18 (31%) patients. CONCLUSION: Thoracic RT with concurrent and consolidative durvalumab is a promising treatment option for cCRT-ineligible patients with LA-NSCLC, demonstrating better PFS with a favorable safety profile compared with historical controls.",
+    "journal": "J Clin Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Multicenter Study",
+      "Clinical Trial, Phase II"
+    ],
+    "authors": "Andreas Rimner, Emily S Lebow, Kelly J Fitzgerald, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Female",
+      "Lung Neoplasms",
+      "Antibodies, Monoclonal",
+      "Male",
+      "Aged",
+      "Chemoradiotherapy",
+      "Prospective Studies",
+      "Aged, 80 and over",
+      "Antineoplastic Agents, Immunological",
+      "Progression-Free Survival",
+      "Middle Aged"
+    ],
+    "doi": "10.1200/JCO-25-02517",
+    "source": "core",
+    "journal_if": 42.1,
+    "journal_quartile": "Q1",
+    "highlight_score": 95,
+    "chinese_conclusion": "DART研究显示，对于不适合同步放化疗的局部晚期非小细胞肺癌患者，胸部放疗同步及巩固度伐利尤单抗治疗可带来有希望的2年无进展生存率（39%）和总生存率（54%），且安全性可控。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "immunotherapy",
+      "radiotherapy"
+    ],
+    "chinese_keywords": [
+      "度伐利尤单抗",
+      "局部晚期非小细胞肺癌",
+      "放射治疗",
+      "同步放化疗不适合",
+      "无进展生存期"
+    ]
+  }
+]
