@@ -1,0 +1,100 @@
+[
+  {
+    "pmid": "42933639",
+    "title": "Final analysis of the Neotorch study: perioperative toripalimab in combination with chemotherapy for patients with stage Ⅱ/Ⅲ resectable non-small-cell lung cancer.",
+    "abstract": "BACKGROUND: Interim analysis of the Neotorch study demonstrated significant benefit in event-free survival (EFS) and major pathological response (MPR) rate for perioperative toripalimab plus chemotherapy in patients with resectable stage Ⅲ non-small-cell lung cancer (NSCLC). In this article, we report the overall final analysis results of the stage Ⅱ and Ⅲ patients in this study. PATIENTS AND METHODS: Eligible patients with treatment-naïve resectable stage II or stage IIIA, IIIB (N2) NSCLC were randomly assigned to receive toripalimab or placebo plus chemotherapy as neoadjuvant treatment (three cycles), adjuvant treatment (one cycle), and toripalimab or placebo monotherapy as maintenance treatment (up to 13 cycles). The primary endpoints of this study were EFS assessed by investigators and MPR evaluated by blinded independent pathologic review in stage Ⅲ patients, as well as the overall outcome in stage Ⅱ and Ⅲ patients. RESULTS: A total of 501 patients in China were included in this randomized study (toripalimab arm: N = 250, placebo arm: N = 251). Baseline characteristics were generally balanced between the 2 arms. At the final analysis (median follow-up of 48.2 months), the investigator-assessed EFS was significantly improved in the toripalimab arm, with a stratified hazard ratio (HR) of 0.52 [95% confidence interval (CI) 0.39-0.68, stratified P < 0.0001]. The median EFS in the toripalimab arm was not reached, while it was 20.2 months in the placebo arm. The between-arm difference in MPR rate was statistically significant and clinically meaningful (47% compared with 9%, P < 0.0001). Overall survival (OS) prolongation was also statistically significant in the toripalimab arm (HR 0.66, 95% CI 0.49-0.89, P = 0.0072), with median survival not reached in either arm. The safety profile was consistent with that of the interim analysis, with no new safety signals identified. CONCLUSIONS: Perioperative toripalimab plus chemotherapy demonstrated durable and significant benefits in EFS, MPR, and OS in patients with resectable stage Ⅱ and Ⅲ NSCLC, with a manageable safety profile. GRAPHICAL ABSTRACT.",
+    "journal": "Ann Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "authors": "Z M Li, L Wu, W X Wang, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Female",
+      "Lung Neoplasms",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Neoplasm Staging",
+      "Male",
+      "Aged",
+      "Middle Aged",
+      "Neoadjuvant Therapy",
+      "Adult",
+      "Chemotherapy, Adjuvant",
+      "Antibodies, Monoclonal, Humanized",
+      "Neotorch",
+      "final analysis"
+    ],
+    "doi": "10.1016/j.annonc.2026.10.094",
+    "source": "core",
+    "journal_if": 56.7,
+    "journal_quartile": "Q1",
+    "highlight_score": 120,
+    "chinese_conclusion": "在可切除的Ⅱ/Ⅲ期非小细胞肺癌患者中，围手术期特瑞普利单抗联合化疗显著改善无事件生存期、主要病理缓解率和总生存期，且安全性可控。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "immunotherapy",
+      "surgery",
+      "chemotherapy"
+    ],
+    "chinese_keywords": [
+      "围手术期免疫治疗",
+      "特瑞普利单抗",
+      "非小细胞肺癌",
+      "无事件生存期",
+      "主要病理缓解"
+    ]
+  },
+  {
+    "pmid": "42933636",
+    "title": "Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study.",
+    "abstract": "BACKGROUND: In the DeLLphi-304 trial, at a median follow-up of <12 months, tarlatamab significantly improved overall survival (OS; P < 0.001), progression-free survival (PFS; P = 0.002), and patient-reported outcomes (PROs), and demonstrated a favorable safety profile versus chemotherapy. We report efficacy and safety outcomes after extended follow-up in patients with small-cell lung cancer (SCLC). PATIENTS AND METHODS: In this phase III, open-label trial, patients with SCLC whose disease had progressed on or after platinum-based chemotherapy were randomly assigned (1 : 1) to receive either tarlatamab or chemotherapy (topotecan, lurbinectedin, or amrubicin) until disease progression, unacceptable toxicity, or death. The primary endpoint was OS. Secondary endpoints included investigator-assessed PFS, objective response, disease control, duration of response per RECIST v1.1, PROs, and safety. RESULTS: As of data cut-off (18 February 2026), median OS was 13.6 and 8.4 months with tarlatamab and chemotherapy, respectively (median follow-up, 23.3 and 22.8 months). Median PFS was 4.2 and 3.2 months, respectively (median follow-up, 22.2 and 21.9 months). Kaplan-Meier estimated OS rates at 12 and 24 months were 55.9% and 30.3% with tarlatamab versus 39% and 14.9% with chemotherapy; corresponding PFS rates at 12 and 24 months were 20.6% and 14.2% versus 5.9% and 2.3%. Objective response rate was 35.4% with tarlatamab, including six confirmed complete responses versus 20.4% with chemotherapy; at data cut-off, ongoing responses were observed in 31.1% (28 of 90) versus 3.8% (2 of 52) of responders, respectively. Sustained disease control for ≥52 weeks was observed in 24.4% versus 4.3%. Treatment-related adverse events (TRAEs) led to treatment discontinuation in 3.2% versus 6.6%; grade ≥3 events decreased over time, with no serious TRAEs with onset ≥12 months. Cytokine release syndrome and immune effector cell-associated neurotoxicity syndrome occurred early in treatment and were predominantly low grade. CONCLUSIONS: With extended follow-up, tarlatamab continues to demonstrate sustained and durable clinical benefit and a favorable long-term tolerability profile versus chemotherapy, in patients with SCLC after first-line platinum-based chemotherapy, supporting its use as the standard of care in this setting.",
+    "journal": "Ann Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase III",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "authors": "C M Rudin, M-J Ahn, M Schuler, et al.",
+    "keywords": [
+      "Humans",
+      "Small Cell Lung Carcinoma",
+      "Lung Neoplasms",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Female",
+      "Aged",
+      "Male",
+      "Middle Aged",
+      "Follow-Up Studies",
+      "Topotecan",
+      "Progression-Free Survival",
+      "Carbolines",
+      "Heterocyclic Compounds, 4 or More Rings",
+      "Anthracyclines",
+      "Adult"
+    ],
+    "doi": "10.1016/j.annonc.2026.10.095",
+    "source": "core",
+    "journal_if": 56.7,
+    "journal_quartile": "Q1",
+    "highlight_score": 120,
+    "chinese_conclusion": "在铂类化疗后进展的小细胞肺癌患者中，延长随访显示tarlatamab相比化疗持续改善总生存期和无进展生存期，且长期耐受性良好。",
+    "pathology": "SCLC",
+    "treatment_tags": [
+      "immunotherapy",
+      "chemotherapy"
+    ],
+    "chinese_keywords": [
+      "tarlatamab",
+      "小细胞肺癌",
+      "总生存期",
+      "无进展生存期",
+      "免疫治疗"
+    ]
+  }
+]
