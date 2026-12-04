@@ -33,7 +33,7 @@
     "journal_if": 56.7,
     "journal_quartile": "Q1",
     "highlight_score": 120,
-    "chinese_conclusion": "在可切除的Ⅱ/Ⅲ期非小细胞肺癌患者中，围手术期特瑞普利单抗联合化疗显著改善无事件生存期、主要病理缓解率和总生存期，且安全性可控。",
+    "chinese_conclusion": "围手术期特瑞普利单抗联合化疗在可切除的Ⅱ/Ⅲ期非小细胞肺癌患者中，显著改善了无事件生存期、主要病理缓解率和总生存期，且安全性可控。",
     "pathology": "NSCLC",
     "treatment_tags": [
       "immunotherapy",
@@ -41,9 +41,9 @@
       "chemotherapy"
     ],
     "chinese_keywords": [
-      "围手术期免疫治疗",
-      "特瑞普利单抗",
       "非小细胞肺癌",
+      "围手术期治疗",
+      "特瑞普利单抗",
       "无事件生存期",
       "主要病理缓解"
     ]
@@ -83,15 +83,15 @@
     "journal_if": 56.7,
     "journal_quartile": "Q1",
     "highlight_score": 120,
-    "chinese_conclusion": "在铂类化疗后进展的小细胞肺癌患者中，延长随访显示tarlatamab相比化疗持续改善总生存期和无进展生存期，且长期耐受性良好。",
+    "chinese_conclusion": "在经铂类化疗后进展的小细胞肺癌患者中，tarlatamab与化疗相比持续显示出持久的生存获益和良好的长期耐受性，支持其作为该人群的标准治疗。",
     "pathology": "SCLC",
     "treatment_tags": [
       "immunotherapy",
       "chemotherapy"
     ],
     "chinese_keywords": [
-      "tarlatamab",
       "小细胞肺癌",
+      "tarlatamab",
       "总生存期",
       "无进展生存期",
       "免疫治疗"
