@@ -1,0 +1,173 @@
+[
+  {
+    "pmid": "42987631",
+    "title": "Adverse events in placebo arms of phase III lung cancer trials: a systematic review and meta-analysis.",
+    "abstract": "BACKGROUND: Adverse events (AEs) are routinely reported in placebo arms of lung cancer trials, yet these data have seldom been systematically synthesized. This meta-analysis aimed to quantify the incidence of AEs in placebo arms of phase III randomized controlled trials (RCTs) for non-small cell lung cancer (NSCLC) and small cell lung cancer (SCLC). METHODS: We systematically searched PubMed, Embase, Ovid Medline, and Cochrane Library for phase III RCTs evaluating targeted therapy and/or immunotherapy in NSCLC or SCLC that included a placebo arm. Pooled incidence was estimated using random-effects models for any-grade and grade 3 or 4 AEs, treatment modifications (interruption, dose reduction, or discontinuation) due to AEs, and common AEs. RESULTS: Twenty-six RCTs comprising 7641 placebo-treated patients were included. The pooled incidence of any-grade AEs was 84% (95%CI: 78-90%, 95%PI: 54-100%), with grade 3 or 4 AEs occurring in 25% (95%CI: 19-32%, 95%PI: 4-57%). The most frequent any-grade AEs were fatigue (20%), dyspnea (20%), and cough (20%). Grade 3 or 4 AEs most commonly included fatigue (4%), dyspnea (3%), pneumonia (2%), and hypertension (2%). Treatment interruption or dose reduction due to AEs occurred in 10% (95%CI: 6-15%, 95%PI: 0-36%), and discontinuation in 5% (95%CI: 4-8%, 95%PI: 0-17%). CONCLUSION: Placebo-treated patients with lung cancer experience substantial AE burden, may attributable to disease itself and its prior treatment. The scarcity of nocebo-related data underscores the urgent need for future studies to investigate its mechanisms and systematically assess negative expectancy in patients.",
+    "journal": "Lung Cancer",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Systematic Review",
+      "Journal Article",
+      "Meta-Analysis",
+      "Review"
+    ],
+    "authors": "Junhua Zhang, Weiyu Chen, Lei Mi, et al.",
+    "keywords": [
+      "Humans",
+      "Lung Neoplasms",
+      "Randomized Controlled Trials as Topic",
+      "Clinical Trials, Phase III as Topic",
+      "Drug-Related Side Effects and Adverse Reactions",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Small Cell Lung Carcinoma",
+      "Placebos",
+      "Immunotherapy",
+      "Adverse events",
+      "Lung cancer",
+      "Nocebo effect",
+      "Non-small cell lung cancer",
+      "Palliative care",
+      "Placebo"
+    ],
+    "doi": "10.1016/j.lungcan.2026.109675",
+    "source": "core",
+    "journal_if": 5.3,
+    "journal_quartile": "Q2",
+    "highlight_score": 100
+  },
+  {
+    "pmid": "42732874",
+    "title": "Adjuvant Osimertinib in Resected EGFR-Mutated Stage IB-IIIA NSCLC: Exploratory 8-Year Overall Survival Landmark Update from the ADAURA Trial.",
+    "abstract": "INTRODUCTION: In ADAURA, adjuvant osimertinib improved disease-free survival (DFS) and overall survival (OS) compared with placebo in patients with resected epidermal growth factor receptor (EGFR)-mutated stage IB-IIIA NSCLC. We report a post hoc exploratory analysis of long-term OS after adjuvant treatment completion. METHODS: Patients (N = 682) were randomized to osimertinib or placebo until recurrence, treatment completion, or discontinuation. Updated survival data were collected from 431 of 558 patients alive at the planned final OS analysis (data cutoff [DCO], January 27, 2023) through yearly follow-up until the current DCO (May 4, 2026) or from accessible records or information from the last contact date after January 27, 2023. Patients without additional follow-up remained censored, with survival time unchanged from the planned final OS analysis DCO (n = 127). This exploratory long-term OS analysis was conducted in all randomized patients. RESULTS: At the current DCO, in the stage II-IIIA population, the OS hazard ratio (HR) was 0.53 (95% confidence interval [CI]: 0.38-0.75); the 8-year OS rates were 74% (osimertinib) versus 58% (placebo); the median follow-up was 92.0 versus 68.5 months. In the stage IB-IIIA population, the OS HR was 0.52 (95% CI: 0.39-0.71); the 8-year OS rates were 79% (osimertinib) versus 64% (placebo); the median follow-up was 93.3 versus 79.6 months. The OS HRs according to EGFR Ex19del and L858R mutations were 0.45 (95% CI: 0.29-0.68) and 0.72 (95% CI: 0.46-1.11), respectively. An OS benefit with osimertinib was observed across subgroups. CONCLUSION: With the longest OS from a global phase III adjuvant trial in EGFR-mutated stage IB-IIIA NSCLC, these additional long-term results further characterize the established survival benefit of adjuvant osimertinib. CLINICAL TRIAL INFORMATION: ADAURA (NCT02511106).",
+    "journal": "J Thorac Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "authors": "Yi-Long Wu, Margarita Majem, Thomas John, et al.",
+    "keywords": [
+      "Humans",
+      "Indoles",
+      "Lung Neoplasms",
+      "Carcinoma, Non-Small-Cell Lung",
+      "ErbB Receptors",
+      "Pyrimidines",
+      "Female",
+      "Male",
+      "Aniline Compounds",
+      "Acrylamides",
+      "Mutation",
+      "Neoplasm Staging",
+      "Middle Aged",
+      "Aged",
+      "Survival Rate"
+    ],
+    "doi": "10.1016/j.jtho.2026.104179",
+    "source": "core",
+    "journal_if": 20.4,
+    "journal_quartile": "Q1",
+    "highlight_score": 100
+  },
+  {
+    "pmid": "42728193",
+    "title": "Long-term safety of first-line osimertinib plus platinum-pemetrexed in EGFR-mutated advanced NSCLC: FLAURA2.",
+    "abstract": "INTRODUCTION: In the phase 3 FLAURA2 trial (NCT04035486), adding platinum-pemetrexed to first-line osimertinib significantly improved survival versus osimertinib monotherapy. We report a long-term longitudinal safety analysis, including incidence and temporal patterns of treatment-emergent adverse events (AEs). METHODS: Patients with EGFR-mutated advanced NSCLC were randomized to either osimertinib plus platinum-pemetrexed (for four cycles, followed by osimertinib plus pemetrexed maintenance), or osimertinib monotherapy. A post-hoc analysis of the combination arm, tailored to individual patients' exposure to each study treatment, was conducted to characterize the safety of three distinct treatment periods: induction (triple-combination therapy; n = 276), pemetrexed-maintenance (osimertinib-plus-pemetrexed; n = 201), and osimertinib-only (n = 206). RESULTS: In the combination arm, median (range) duration of each period was 2.8 (0.1-4.1), 12.4 (0.7-56.1), and 17.8 (0.4-56.8) months, respectively. Onset frequency of any-grade/grade ≥ 3 AEs causally related to treatment was highest during induction (93%/43%), decreasing progressively across the pemetrexed-maintenance (90%/25%) and osimertinib-only (58%/14%) periods. New AEs indicative of hematological, gastrointestinal, and skin/nail toxicity (mostly grade 1/2) were reported most frequently during induction, with reductions in frequency thereafter. Onset frequency of AEs indicative of renal toxicity was higher during pemetrexed maintenance (19%; all grade 1/2) than induction (7%; one grade 3). Rates of AEs leading to osimertinib discontinuation were low across periods (≤8%). CONCLUSIONS: By characterizing safety according to individual treatment exposure, this novel analysis provides insight into the longitudinal safety of the FLAURA2 regimen. With prolonged treatment, grade ≥ 3 AE onset frequency progressively declined over successive treatment periods, while AE profiles remained consistent with the known safety profiles of the individual agents. Median durations of the pemetrexed-maintenance and osimertinib-only periods exceeded 12 and 17 months, respectively. This reinforces the favorable long-term benefit-risk profile of the FLAURA2 regimen. CLINICALTRIALS: gov: NCT04035486.",
+    "journal": "Lung Cancer",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase III"
+    ],
+    "authors": "David Planchard, Pasi A Jänne, James C-H Yang, et al.",
+    "keywords": [
+      "Adult",
+      "Aged",
+      "Aged, 80 and over",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Acrylamides",
+      "Aniline Compounds",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Carcinoma, Non-Small-Cell Lung",
+      "ErbB Receptors",
+      "Indoles",
+      "Lung Neoplasms",
+      "Mutation"
+    ],
+    "doi": "10.1016/j.lungcan.2026.109588",
+    "source": "core",
+    "journal_if": 5.3,
+    "journal_quartile": "Q2",
+    "highlight_score": 100
+  },
+  {
+    "pmid": "42448175",
+    "title": "AdvanTIG-302: Phase 3 Study of Ociperlimab (Anti-TIGIT) Plus Tislelizumab (Anti-PD-1) Versus Pembrolizumab in Untreated, Locally Advanced, Unresectable, or Metastatic NSCLC With PD-L1 Expression of 50% or More.",
+    "abstract": "INTRODUCTION: Novel agents that improve outcomes in NSCLC are needed. Co-inhibition of T-cell immunoreceptor with immunoglobulin and immunoreceptor tyrosine-based inhibitor motif domains and programmed cell death protein 1 (PD-1) may enhance anti-PD-1 activity. AdvanTIG-302 is a phase 3 trial of ociperlimab plus tislelizumab (A), pembrolizumab (B), and tislelizumab (C) in first-line stage III/IV NSCLC with programmed cell death-ligand 1 expression of 50% or more (NCT04746924). METHODS: Eligible patients were randomized (5:5:2) to A, B, or C. The primary objective was overall survival (OS) in A versus B; key secondary analyses were progression-free survival (PFS) and overall response rate (ORR). RESULTS: As of May 30, 2025, the prespecified interim analysis (N = 662) was terminated due to futility; efficacy analyses are descriptive only. Median OS (95% confidence interval [CI]) was 31.9 (25.7-not estimable [NE]), 29.4 (25.8-35.0), and 27.7 (20.0-NE) months for arms A, B, and C, respectively; the stratified hazard ratio for A versus B was 0.97 (95% CI: 0.76-1.23). For A, B, and C, median PFS (95% CI) was 14.3 (11.5-16.0), 10.5 (8.4-12.6), and 16.6 (8.9-26.3) months and ORR (95% CI) was 61.0% (55.1-66.7), 48.8% (42.9-54.7), and 55.7% (44.7-66.3), respectively. In arms A, B, and C, treatment-related adverse events occurred in 84.3%, 79.4%, and 79.3% of patients, respectively. CONCLUSION: Ociperlimab plus tislelizumab had no improvement in OS compared with pembrolizumab; median OS was comparable across arms. Data for B versus C should be interpreted cautiously given the descriptive nature of this comparison. The safety profiles of all treatment arms were well tolerated, with no new safety signals.",
+    "journal": "J Thorac Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase III"
+    ],
+    "authors": "Mark A Socinski, Martin Reck, Luis Paz-Ares, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Antibodies, Monoclonal, Humanized",
+      "Lung Neoplasms",
+      "Female",
+      "Male",
+      "B7-H1 Antigen",
+      "Middle Aged",
+      "Aged",
+      "Adult",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Aged, 80 and over",
+      "Immunotherapy",
+      "Non–small cell lung cancer",
+      "Ociperlimab"
+    ],
+    "doi": "10.1016/j.jtho.2026.104089",
+    "source": "core",
+    "journal_if": 20.4,
+    "journal_quartile": "Q1",
+    "highlight_score": 100
+  },
+  {
+    "pmid": "42409116",
+    "title": "Germline Mutations as Risk Factors for Lung Cancer: A Systematic Review and Meta-Analysis.",
+    "abstract": "INTRODUCTION: Inherited predispositions to lung cancer are increasingly recognized, but the prevalence and distribution of pathogenic germline variants (PGVs) remain incompletely characterized. METHODS: We performed a systematic literature review of studies reporting the prevalence of pathogenic or likely pathogenic (P/LP) germline variants in patients with lung cancer. Random-effects models pooled overall prevalence estimates and gene-specific frequencies for frequently reported genes (EGFR, BRCA1, BRCA2, ATM, CHEK2, and TP53). Subgroup analyses were performed according to cohort type and ancestry. Univariable meta-regression was used to evaluate associations between mean age and sequencing panel size with P/LP prevalence. Case reports and series were qualitatively summarized. RESULTS: A total of 28 studies were included in the meta-analysis. The pooled prevalence of P/LP PGVs was 7.9% (95% confidence interval: 3.8%-15.9%) with high heterogeneity (I2 = 98.8%). Gene-specific prevalence rates were as follows: BRCA2, 0.96%; ATM, 0.67%; TP53, 0.57%; CHEK2, 0.49%; BRCA1, 0.48%; and EGFR, 0.17%. The high-risk enriched cohort had a higher prevalence of P/LP PGVs, whereas variants in DNA damage repair genes were more frequent in non-Asian populations than in East Asians (p < 0.05). A higher PGV prevalence was associated with a lower study-level mean age (per-year odds ratio = 0.91 for increasing age; p = 0.024) and larger sequencing panels (per log increase in tested genes, odds ratio = 1.72; p = 0.013). Case reports described more than 15 rare PGVs, most frequently involving EGFR, particularly EGFR T790M. CONCLUSIONS: Approximately 8% of patients with lung cancer harbor P/LP germline variants, most commonly in DNA damage repair genes. A younger study-level mean age was associated with higher overall prevalence, whereas variants in several DNA damage repair genes were more frequent in non-Asian or mixed populations than in East Asian populations, supporting risk-adapted genetic evaluation.",
+    "journal": "J Thorac Oncol",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "authors": "Ji Young Lee, Sheehyun Kim, Kwon Joong Na, et al.",
+    "keywords": [
+      "Humans",
+      "Germ-Line Mutation",
+      "Lung Neoplasms",
+      "Genetic Predisposition to Disease",
+      "Risk Factors",
+      "Cancer predisposition",
+      "Genetic testing",
+      "Lung cancer",
+      "Meta-analysis",
+      "Pathogenic germline variants",
+      "Systematic review"
+    ],
+    "doi": "10.1016/j.jtho.2026.104069",
+    "source": "core",
+    "journal_if": 20.4,
+    "journal_quartile": "Q1",
+    "highlight_score": 100
+  }
+]
