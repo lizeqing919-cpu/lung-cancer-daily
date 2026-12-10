@@ -1,0 +1,70 @@
+[
+  {
+    "pmid": "42664473",
+    "title": "Perioperative Durvalumab for Resectable Non-Small Cell Lung Cancer: Updated Outcomes From the Phase III AEGEAN Trial.",
+    "abstract": "In AEGEAN, perioperative durvalumab plus neoadjuvant chemotherapy, versus neoadjuvant chemotherapy alone, significantly improved event-free survival (EFS) and pathologic complete response in patients with resectable non-small cell lung cancer (R-NSCLC), with a safety profile consistent with the individual agents. We report EFS from a second planned interim analysis, interim disease-free survival (DFS) and overall survival (OS), and safety, after all patients completed/discontinued treatment. In this phase III, double-blind, placebo-controlled study, patients with treatment-naïve R-NSCLC (stage II-IIIB [N2]) were randomly assigned (1:1) to neoadjuvant platinum-based chemotherapy plus durvalumab/placebo (once every 3 weeks, four cycles) presurgery and then adjuvant durvalumab/placebo (once every 4 weeks, 12 cycles). Efficacy was analyzed in the modified intention-to-treat population (n = 740; for DFS, its resected subpopulation), which excluded patients with documented EGFR/ALK aberrations. As of May 10, 2024 (median follow-up, 25.9 months [censored patients]), EFS benefit favoring the durvalumab arm remained consistent (hazard ratio [HR], 0.69 [95% CI, 0.55 to 0.88]). Numerical improvement in DFS (HR, 0.66 [95% CI, 0.47 to 0.92]) and OS (HR, 0.89 [95% CI, 0.70 to 1.14]) favored the durvalumab arm. Maximum grade 3/4 adverse events occurred in 15.4% and 10.6% of the durvalumab and placebo arms, respectively, during adjuvant treatment. These results further support perioperative durvalumab plus neoadjuvant chemotherapy as a new treatment option.",
+    "journal": "J Clin Oncol",
+    "pubdate": "2026-12-10",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase III",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "authors": "John V Heymach, Jie He, David Harpole, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Antibodies, Monoclonal",
+      "Lung Neoplasms",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Female",
+      "Male",
+      "Neoadjuvant Therapy",
+      "Double-Blind Method",
+      "Middle Aged",
+      "Aged",
+      "Adult",
+      "Chemotherapy, Adjuvant",
+      "Antineoplastic Agents, Immunological"
+    ],
+    "doi": "10.1200/JCO-25-02659",
+    "source": "core",
+    "journal_if": 42.1,
+    "journal_quartile": "Q1",
+    "highlight_score": 120
+  },
+  {
+    "pmid": "42202166",
+    "title": "Air pollution modifies clonal hematopoiesis-associated non-small cell lung cancer risk in nonsmoking individuals.",
+    "abstract": "BACKGROUND: Small particulate matter air pollution (PM2.5) is a recognized driver of non-small cell lung cancer (NSCLC), including in nonsmoking individuals. Inhaled PM2.5 recruits proinflammatory macrophages to the air-lung interface, which promotes malignant lung epithelial cell growth and progression to overt cancer. Smoking is recognized to potentiate this process, though no factors potentiating risk among nonsmoking individuals have been identified. We sought to determine whether clonal hematopoiesis of indeterminate potential (CHIP), a common age-related condition characterized by hyperinflammatory macrophages, synergizes with PM2.5 to promote NSCLC in nonsmoking individuals. METHODS: This study was conducted with data from over 650 000 people in the UK Biobank and All of Us cohorts. PM2.5 exposures were derived based on geospatial estimates and linked with participant residences. The gene-environment interaction between CHIP status and PM2.5 exposures on the risk of incident NSCLC was assesed using Cox proportional hazard regression and meta-analyzed across cohorts. RESULTS: In meta-analysis, CHIP was associated with a greater risk of NSCLC in never-smoking participants (hazard ratio [HR] = 1.76, 95% CI = 1.07 to 2.89). This risk is exacerbated in the setting of above-median PM2.5 levels (HR = 2.51, 95% CI = 1.55 to 4.05; P = .02 for interaction). The CHIP-PM2.5 interaction is also associated with elevated markers of systemic inflammation. CONCLUSION: Together, these results suggest that CHIP and PM2.5 form a novel somatic gene-environment interaction promoting inflammation and NSCLC tumorigenesis in nonsmoking individuals.",
+    "journal": "J Natl Cancer Inst",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Meta-Analysis"
+    ],
+    "authors": "Marco M Buttigieg, Caitlyn Vlasschaert, Yash Pershad, et al.",
+    "keywords": [
+      "Humans",
+      "Lung Neoplasms",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Air Pollution",
+      "Female",
+      "Particulate Matter",
+      "Male",
+      "Middle Aged",
+      "Clonal Hematopoiesis",
+      "Aged",
+      "Non-Smokers",
+      "Risk Factors",
+      "Gene-Environment Interaction",
+      "Environmental Exposure"
+    ],
+    "doi": "10.1093/jnci/djag159",
+    "source": "fallback",
+    "journal_if": 11.2,
+    "journal_quartile": "Q1",
+    "highlight_score": 100
+  }
+]
