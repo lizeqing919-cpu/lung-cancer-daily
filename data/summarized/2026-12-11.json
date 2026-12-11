@@ -1,0 +1,48 @@
+[
+  {
+    "pmid": "42161344",
+    "title": "Pembrolizumab with or without chemotherapy among older adults with advanced lung adenocarcinoma: a national, nonrandomized open-label phase 2 trial (Alliance A171901).",
+    "abstract": "BACKGROUND: Older adults remain underrepresented in prospective trials of immunotherapy for advanced lung cancer. To estimate pembrolizumab adverse events, we conducted a multicenter, nonrandomized, open-label phase 2 trial of oncologist-choice first-line pembrolizumab with or without chemotherapy for older adults with advanced lung adenocarcinoma. METHODS: Alliance for Clinical Trials in Oncology A171901 enrolled patients aged 70 years and older with stage IV or recurrent lung adenocarcinoma starting oncologist's choice of first-line pembrolizumab with or without carboplatin and pemetrexed. The primary endpoint was the proportion of patients experiencing a solicited grade 3 or greater adverse event within 6 months. Secondary endpoints included overall survival, quality of life, and association of a geriatric assessment toxicity risk score with severe adverse events. RESULTS: Among 95 evaluable patients, 43 (45.3%) received pembrolizumab and 52 (54.7%) received pembrolizumab plus chemotherapy. Median age was 77 years (range = 70-92 years); 11.6% had an E Performance Status of 2 or higher. During 6 months of treatment, 25.6% (95% CI = 13.5% to 41.2%) experienced a solicited grade 3 or greater adverse event in the monotherapy group and 42.3% (95% CI = 28.7% to 56.8%) in the combination group. Median overall survival was 16.4 months (95% CI = 10.1 to not estimable) with monotherapy and 29.9 months (95% CI = 16.4 to not estimable) with combination therapy. Quality of life worsened during treatment. The geriatric assessment toxicity risk score was not associated with severe adverse events with pembrolizumab with or without chemotherapy. CONCLUSIONS: Older adults with advanced lung adenocarcinoma receiving pembrolizumab with or without chemotherapy had comparable adverse event rates to those in prior registration trials that excluded medically frail patients. These findings can inform shared decision making and support inclusion of older adults in future trials. CLINICAL TRIAL: NCT04533451 (https://clinicaltrials.gov/study/NCT04533451).",
+    "journal": "J Natl Cancer Inst",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
+    ],
+    "authors": "Melisa L Wong, Minji K Lee, Oudom Kour, et al.",
+    "keywords": [
+      "Humans",
+      "Aged",
+      "Antibodies, Monoclonal, Humanized",
+      "Female",
+      "Male",
+      "Lung Neoplasms",
+      "Aged, 80 and over",
+      "Adenocarcinoma of Lung",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Quality of Life",
+      "Pemetrexed",
+      "Carboplatin",
+      "Neoplasm Staging"
+    ],
+    "doi": "10.1093/jnci/djag157",
+    "source": "fallback",
+    "journal_if": 11.2,
+    "journal_quartile": "Q1",
+    "highlight_score": 75,
+    "chinese_conclusion": "在晚期肺腺癌老年患者中，帕博利珠单抗单药或联合化疗的严重不良事件发生率与既往注册试验相当，联合组中位总生存期为29.9个月，单药组为16.4个月，生活质量在治疗期间恶化。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "immunotherapy",
+      "chemotherapy"
+    ],
+    "chinese_keywords": [
+      "帕博利珠单抗",
+      "晚期肺腺癌",
+      "老年患者",
+      "不良事件",
+      "总生存期"
+    ]
+  }
+]
