@@ -1,0 +1,97 @@
+[
+  {
+    "pmid": "42419585",
+    "title": "An Optimization Randomized Clinical Trial to Identify an Effective, Efficient Smoking Cessation Intervention in the Context of Lung Cancer Screening: Cessation and Screening to Save Lives.",
+    "abstract": "BACKGROUND: Approximately 50% of the estimated 14 million people eligible for lung cancer screening (LCS) currently smoke. Gaps in knowledge regarding optimal tobacco treatment interventions in the context of LCS remain. RESEARCH QUESTION: What is the most value-efficient, evidence-based combination of tobacco treatment component(s) for people seeking LCS who smoke? STUDY DESIGN AND METHODS: Cessation and Screening to Save Lives (CASTL) is an optimization randomized clinical trial conducted at 17 LCS sites in the US. Eligible participants 50 to 80 years of age, scheduled for LCS, and currently smoking were randomized to 1 of 16 combinations of tobacco treatment components: enhanced standard care, motivational interviewing, nicotine patch/lozenge, and message framing. The primary outcome was self-reported abstinence at 6-month follow-up. The cost of each combination of components was estimated as a function of time and resources. RESULTS: Of the 758 participants at enrollment, about 5% of participants were not interested in quitting, 59% were considering quitting, and 38% already were making changes in their smoking. Most (79%) reported smoking within 30 minutes of waking, indicating a high nicotine dependence. Although there were no significant differences among the intervention components, the most value-efficient intervention with respect to expected abstinence was loss-framed messaging, nicotine patch, and lozenge (expected abstinence rate, 30%; mean cost, $287.41). Among the less-costly combinations, a value-efficient alternative included gain-framed messaging only (abstinence, 13%; cost, $51.29). INTERPRETATION: Our results show that LCS provides a compelling opportunity to provide evidence-based tobacco treatment to individuals at risk for lung cancer. Integrating combination nicotine replacement therapy and brief communication about the harms of smoking is a promising value-efficient, feasible option for improving cessation outcomes. Future trials should evaluate the effectiveness implementation of this promising package and examine scalable strategies for implementation of tobacco use treatment in LCS settings. CLINICAL TRIAL REGISTRATION: ClinicalTrials.gov; No.: 03315910; URL: www. CLINICALTRIALS: gov.",
+    "journal": "Chest",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "authors": "Jamie S Ostroff, Donna Shelley, Lou-Anne R Chichester, et al.",
+    "keywords": [
+      "Humans",
+      "Smoking Cessation",
+      "Lung Neoplasms",
+      "Female",
+      "Male",
+      "Middle Aged",
+      "Aged",
+      "Early Detection of Cancer",
+      "Nicotine Replacement Therapy",
+      "Aged, 80 and over",
+      "Motivational Interviewing",
+      "Tobacco Use Cessation Devices",
+      "United States",
+      "Cost-Benefit Analysis",
+      "LDCT scan"
+    ],
+    "doi": "10.1016/j.chest.2026.06.042",
+    "source": "fallback",
+    "journal_if": 9.6,
+    "journal_quartile": "Q1",
+    "highlight_score": 100,
+    "chinese_conclusion": "在肺癌筛查人群中，结合尼古丁替代疗法和以损失框架的简短戒烟信息可能是最具成本效益的戒烟干预方案。",
+    "pathology": "Other",
+    "treatment_tags": [
+      "supportive care"
+    ],
+    "chinese_keywords": [
+      "戒烟",
+      "肺癌筛查",
+      "尼古丁替代疗法",
+      "动机性访谈",
+      "成本效益"
+    ]
+  },
+  {
+    "pmid": "43077896",
+    "title": "Decoding immune signatures driving brain metastases in stage III non-small cell lung cancer.",
+    "abstract": "BACKGROUND: Development of brain metastasis (BM) during follow-up remains challenging in radically treated stage III Non-Small Cell Lung Cancer (NSCLC). Characterizing the molecular and immunological landscape of primary tumors may provide insight into factors associated with subsequent BM development. We performed comparative targeted gene expression profiles in primary tumors from patients with radically treated stage III NSCLC who developed BM versus those with other organ metastases (OOM). METHODS: Exploratory analysis of two prospective studies (NVALT-11 [NCT01282437], NL3335) and one retrospective series including patients with adequately staged and radically treated stage III NSCLC. Available baseline FFPE biopsies of the primary (stage III NSCLC diagnosis) were collected. PanCancer IO 360™ Panel was utilized to measure gene expression profiles. Targeted gene expression analysis was performed using NanoString Technology. In-depth multiplex protein spatial measurements in independent NSCLC samples (BM = 6 and OOM = 10) was performed using GeoMx™ Digital Spatial Profiler (DSP) profiling. RESULTS: Tissue samples of 208/636 patients were evaluated (excluded: n = 329 non-primary samples and n = 99 tissue unavailable). Additionally, 166 samples were excluded because of insufficient RNA, and 1 sample was excluded because it was a duplicate. A total of 41 samples were included (11 BM, 30 OOM). We revealed elevated expression of a mast cell gene-signature in the primary of the BM-development group. With DSP profiling we identified higher expression of CD14, FOXP3, and BCL-2 proteins within tumor infiltrated regions of the BM group. CONCLUSIONS: These findings identify immune features of primary NSCLC associated with subsequent BM development and warrant validation in larger independent cohorts.",
+    "journal": "Lung Cancer",
+    "pubdate": "2026-12-01",
+    "pubtypes": [
+      "Clinical Trial, Phase III",
+      "Journal Article",
+      "Multicenter Study",
+      "Randomized Controlled Trial"
+    ],
+    "authors": "Shiva Najjary, Disha Vadgama, Johan M Kros, et al.",
+    "keywords": [
+      "Aged",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Biomarkers, Tumor",
+      "Brain Neoplasms",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Gene Expression Profiling",
+      "Gene Expression Regulation, Neoplastic",
+      "Lung Neoplasms",
+      "Neoplasm Staging",
+      "Prospective Studies",
+      "Retrospective Studies",
+      "Transcriptome"
+    ],
+    "doi": "10.1016/j.lungcan.2026.109692",
+    "source": "fallback",
+    "journal_if": 5.3,
+    "journal_quartile": "Q2",
+    "highlight_score": 100,
+    "chinese_conclusion": "在III期非小细胞肺癌患者中，原发肿瘤的免疫微环境特征（如肥大细胞基因签名、CD14、FOXP3、BCL-2表达）可能与后续脑转移的发生相关。",
+    "pathology": "NSCLC",
+    "treatment_tags": [
+      "immunotherapy"
+    ],
+    "chinese_keywords": [
+      "非小细胞肺癌",
+      "脑转移",
+      "免疫微环境",
+      "基因表达谱",
+      "生物标志物"
+    ]
+  }
+]
