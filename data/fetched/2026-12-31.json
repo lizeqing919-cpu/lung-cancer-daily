@@ -1,0 +1,72 @@
+[
+  {
+    "pmid": "42126144",
+    "title": "Novel multiplex immunofluorescence-based tumor inflammation score provides apparent predictive biomarker in a phase I/II study of pembrolizumab with gemcitabine in patients with previously-treated advanced non-small cell lung cancer (NSCLC).",
+    "abstract": "Retrospective characterization of cell‒cell relationships in the tumor microenvironment provides significantly better predictive power than PD-L1 expression, tumor mutational burden (TMB), or gene expression profiles. In this small study assessing the safety and possible efficacy of gemcitabine and pembrolizumab in immunotherapy-naïve patients with NSCLC who have received prior treatment, we investigated both standard and novel immune parameters in 16 enrolled patients (NCT03083808). The combination of gemcitabine and pembrolizumab could be administered safely but did not demonstrate synergism compared with historical controls. Novel findings of this study are that elevated frequencies of regulatory T cells near CD3 T cells at baseline were associated with improved outcome to treatment (p < 0.05). Integrating this Treg/T cell relationship metric together with overall T-cell density yielded a tumor inflammation score that correlated (p < 0.002) with disease response. We postulate that this is indicative of an ongoing anticancer immune response. Additionally, while prior studies documented that IgG Ab responses to TAA can identify targets of a coordinated T and B cell response and evidence of immune surveillance, this study found that high autoantibody responses, while not statistically significant, trended toward a worse outcome (p = 0.06). This suggests to us that tumors may have developed mechanisms to escape the immune response to these TAAs.",
+    "journal": "Oncoimmunology",
+    "pubdate": "2026-12-31",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase I",
+      "Clinical Trial, Phase II"
+    ],
+    "authors": "Rachel E Sanborn, Shawn M Jensen, Christopher Paustian, et al.",
+    "keywords": [
+      "Humans",
+      "Gemcitabine",
+      "Antibodies, Monoclonal, Humanized",
+      "Deoxycytidine",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "Female",
+      "Male",
+      "Middle Aged",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Biomarkers, Tumor",
+      "Tumor Microenvironment",
+      "Aged",
+      "Inflammation",
+      "T-Lymphocytes, Regulatory"
+    ],
+    "doi": "",
+    "source": "core",
+    "journal_if": 6.4,
+    "journal_quartile": "Q2",
+    "highlight_score": 25
+  },
+  {
+    "pmid": "41732954",
+    "title": "A mixed inflammatory peripheral signature defines clinical outcomes in a phase II trial combining pembrolizumab with paclitaxel and carboplatin in melanoma.",
+    "abstract": "Checkpoint blockade of PD-1 with pembrolizumab provides long-term survival to a significant proportion of patients with metastatic melanoma. Pembrolizumab has been successfully used in combination with chemotherapy in non-small-cell lung cancer to increase the response rate. This phase II trial combined pembrolizumab with carboplatin/paclitaxel (CP) to assess its safety and efficacy, and to identify correlates of responses. Thirty patients without prior immunotherapy for unresectable/metastatic melanoma were treated with pembrolizumab and CP. Peripheral blood was collected at baseline and after 2 cycles to characterize systemic immune activity by multiplex assays and flow cytometry. Seventy percent of patients received all 4 cycles of CP; 87% received pembrolizumab for 2 y or until progression. Grade 3 and higher adverse events (AEs) occurred in 50% of the patients. The overall response rate (ORR) and disease control rate (DCR) by irRC criteria were 43% and 53%, respectively. Median overall survival (OS) was 23.8 months. Objective response was associated with a lower frequency of naive CD8 T cells and low plasma CCL3 at baseline, along with a larger proportion of mature NK cells and of CD4 T cells expressing BTLA or LAIR-1. Survival rate was higher for patients with lower baseline of IL-6, IL-8, and CD4+CD39+ T cells. Following treatment, pro-inflammatory soluble factors increased in both responders and non-responders. Addition of CP to pembrolizumab in this study did not appear to result in a response or survival advantage and was less tolerable than immunotherapy alone. Correlative data point to peripheral signals to investigate further as potential biomarkers. Trial registration: clinicaltrials.gov, NCT02617849, registered on December 1st, 2015.",
+    "journal": "Oncoimmunology",
+    "pubdate": "2026-12-31",
+    "pubtypes": [
+      "Clinical Trial, Phase II",
+      "Journal Article",
+      "Multicenter Study"
+    ],
+    "authors": "Caroline Lambert, Rahima Jamal, Paméla Thébault, et al.",
+    "keywords": [
+      "Adult",
+      "Aged",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Antibodies, Monoclonal, Humanized",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Biomarkers, Tumor",
+      "Carboplatin",
+      "Melanoma",
+      "Paclitaxel",
+      "Treatment Outcome",
+      "Melanoma",
+      "NK cells"
+    ],
+    "doi": "",
+    "source": "core",
+    "journal_if": 6.4,
+    "journal_quartile": "Q2",
+    "highlight_score": 25
+  }
+]
