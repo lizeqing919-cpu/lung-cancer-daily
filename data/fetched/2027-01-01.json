@@ -1,0 +1,226 @@
+[
+  {
+    "pmid": "43154167",
+    "title": "Long-term overall survival with first-line PD-L1 or PD-1 inhibition with or without chemotherapy versus chemotherapy alone for advanced non-small-cell lung cancer with low-positive PD-L1 expression: a systematic review and reconstructed individual patient data meta-analysis.",
+    "abstract": "BACKGROUND: For patients with advanced non-small-cell lung cancer (NSCLC) with a low-positive PD-L1 tumour proportion score (TPS) of 1-49%, first-line treatment with PD-L1 or PD-1 inhibition plus chemotherapy is commonly preferred over PD-L1 or PD-1 inhibitor monotherapy. However, to our knowledge, no prospective randomised trials have directly compared these regimens, and the benefit of adding chemotherapy to immunotherapy for this population remains incompletely defined. We aimed to conduct a comparative assessment of PD-L1 or PD-1 inhibition plus chemotherapy with PD-L1 or PD-1 inhibitor monotherapy in treatment-naive advanced NSCLC with low-positive PD-L1 expression. METHODS: For this systematic review and reconstructed individual patient data meta-analysis, we searched PubMed, Embase, and abstracts from major oncology conferences from database inception or earliest available date to Feb 13, 2026, for randomised phase 3 trials that compared PD-L1 or PD-1 inhibitor monotherapy, or PD-L1 or PD-1 inhibition plus chemotherapy, with chemotherapy alone in patients with treatment-naive advanced NSCLC, and reported outcomes by PD-L1 expression. Regimens containing CTLA-4 inhibitors were excluded. Individual patient data were extracted from Kaplan-Meier curves using WebPlotDigitizer version 5, followed by reconstruction using the IPDfromKM method; where necessary, data were derived for the PD-L1 TPS 1-49% population using the KMSubtraction method. The primary outcome was overall survival and the secondary outcome was progression-free survival. Cox proportional hazards models were applied to estimate hazard ratios (HRs) in univariate analyses. The study was registered with PROSPERO, CRD420261331238. FINDINGS: The initial search returned 3720 results. 16 randomised controlled trials comprising 3975 patients with low-positive PD-L1 expression met the eligibility criteria and were included in the study. Of these 16 trials, 12 evaluated PD-L1 or PD-1 inhibition plus chemotherapy versus chemotherapy alone and four evaluated PD-L1 or PD-1 inhibitor monotherapy versus chemotherapy. With a median follow-up of 44·5 months (95% CI 43·3-47·4), median overall survival was 21·6 months (95% CI 19·6-23·6) for PD-L1 or PD-1 inhibition plus chemotherapy (n=932), 13·1 months (11·8-15·0) for PD-L1 or PD-1 inhibitor monotherapy (n=977), and 14·9 months (13·8-15·6) for chemotherapy alone (n=1795). PD-L1 or PD-1 inhibition plus chemotherapy was associated with significantly improved overall survival compared with PD-L1 or PD-1 inhibitor monotherapy (HR 0·67 [95% CI 0·61-0·74]; p<0·0001), including a near doubling of the 5-year overall survival rate (22·5% [95% CI 19·4-26·1] vs 11·7% [9·5-14·3]) and of median progression-free survival (8·8 months [95% CI 8·3-9·9] vs 4·2 months [4·0-4·5]; HR 0·57 [95% CI 0·52-0·64]; p<0·0001). PD-L1 or PD-1 inhibitor monotherapy was associated with similar overall survival to chemotherapy alone (HR 1·03 [95% CI 0·94-1·12]; p=0·56), but shorter median progression-free survival (4·2 months [95% CI 4·0-4·5] vs 6·1 months [5·8-6·3]; HR 1·16 [95% CI 1·07-1·27]; p=0·0007). INTERPRETATION: In patients with treatment-naive advanced NSCLC with low-positive PD-L1 expression, PD-L1 or PD-1 inhibition plus chemotherapy was associated with longer progression-free survival and overall survival than PD-L1 or PD-1 inhibitor monotherapy and showed durable long-term benefit, supporting the preferred use of this approach in eligible patients. PD-L1 or PD-1 inhibitor monotherapy remains a valid alternative for patients in whom combination therapy is contraindicated. FUNDING: None.",
+    "journal": "Lancet Oncol",
+    "pubdate": "2027-01-01",
+    "pubtypes": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "authors": "Alessandro Di Federico, Francesco Mantuano, Sara Stumpo, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "B7-H1 Antigen",
+      "Programmed Cell Death 1 Receptor",
+      "Immune Checkpoint Inhibitors",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Randomized Controlled Trials as Topic"
+    ],
+    "doi": "10.1016/S1470-2045(26)00536-X",
+    "source": "core",
+    "journal_if": 41.6,
+    "journal_quartile": "Q1",
+    "highlight_score": 140
+  },
+  {
+    "pmid": "42918419",
+    "title": "Nivolumab plus relatlimab with platinum-doublet chemotherapy versus nivolumab with platinum-doublet chemotherapy in stage IV or recurrent non-small-cell lung cancer: clinical, translational, and patient-reported outcomes results from the phase II RELATIVITY-104 study.",
+    "abstract": "BACKGROUND: Programmed death 1-blocking antibody, nivolumab, plus lymphocyte-activation gene 3-blocking antibody, relatlimab, is approved for advanced melanoma. We report results from Part 2 of RELATIVITY-104, the first phase II, proof-of-concept, head-to-head study to evaluate first-line nivolumab plus relatlimab plus platinum-doublet chemotherapy (PDCT) versus nivolumab plus PDCT in patients with stage IV/recurrent non-small-cell lung cancer (NSCLC). PATIENTS AND METHODS: In Part 2, patients were randomly assigned 1 : 1 to nivolumab plus relatlimab plus PDCT or nivolumab plus PDCT. The primary endpoint was objective response rate (ORR) per blinded independent central review (BICR). Secondary endpoints included progression-free survival (PFS) and duration of response (DOR) per BICR, ORR and PFS by subgroups, and safety. Exploratory analyses included overall survival (OS), biomarker, translational, and patient-reported outcomes. RESULTS: In Part 2, the primary endpoint was not met (ORR, 51.3% for nivolumab plus relatlimab plus PDCT versus 45.0% for nivolumab plus PDCT); PFS hazard ratio [HR; 90% confidence interval (CI)] was 0.89 (0.72-1.09). A trend toward improved clinical benefit was seen with nivolumab plus relatlimab plus PDCT in a subgroup of patients with programmed death ligand 1 (PD-L1) ≥1% and nonsquamous histology (ORR: 58.0% versus 39.6%; PFS: HR 0.68, 90% CI 0.46-1.01). A potential improvement in OS was observed with nivolumab plus relatlimab plus PDCT in the PD-L1 ≥1% nonsquamous subgroup (HR 0.60, 90% CI 0.38-0.94). The safety profile of nivolumab plus relatlimab plus PDCT was manageable and consistent with previous reports. CONCLUSION: In RELATIVITY-104, the addition of relatlimab to standard of care did not improve outcomes in the unselected all-randomized population. However, positive trends observed in the subgroup of patients with tumor PD-L1 ≥1% and nonsquamous NSCLC supports further investigation in these patients in the phase III RELATIVITY-1093 study.",
+    "journal": "Ann Oncol",
+    "pubdate": "2027-01-01",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase II",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "authors": "N Girard, M Burotto, L G Paz-Ares, et al.",
+    "keywords": [
+      "Adult",
+      "Aged",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Antibodies, Monoclonal, Humanized",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "Neoplasm Recurrence, Local",
+      "Neoplasm Staging",
+      "Nivolumab",
+      "Patient Reported Outcome Measures",
+      "Progression-Free Survival"
+    ],
+    "doi": "10.1016/j.annonc.2026.10.103",
+    "source": "core",
+    "journal_if": 56.7,
+    "journal_quartile": "Q1",
+    "highlight_score": 120
+  },
+  {
+    "pmid": "43258102",
+    "title": "Zidesamtinib in Previously Treated ",
+    "abstract": "BACKGROUND: Zidesamtinib is a ROS1 tyrosine kinase inhibitor (TKI) with preclinical activity against diverse ROS1 fusions and drug-resistance mutations (including ROS1 G2032R), brain penetrance, and high selectivity for ROS1 over tropomyosin receptor kinase. METHODS: In this registrational, international, phase 1-2 study, we evaluated zidesamtinib in patients with advanced ROS1 fusion-positive solid tumors. Study end points in patients with non-small-cell lung cancer (NSCLC) receiving the phase 2 dose (100 mg daily) were objective response (primary end point in the phase 2 portion of the study), duration of response, intracranial response, progression-free survival, and safety. RESULTS: The median follow-up was 16.8 months. Among 118 patients who had previously received at least one ROS1 TKI (range, one to four) and could be evaluated for efficacy (49% of whom had received lorlatinib, repotrectinib, or taletrectinib, and 53% of whom had received chemotherapy), 47% (95% confidence interval [CI], 37 to 56) had a response. Among 56 patients previously treated with crizotinib or entrectinib (46% of whom had received chemotherapy), 54% (95% CI, 40 to 67) had a response, an estimated 83% (95% CI, 64 to 92) had a continued response at 18 months, and the median progression-free survival was 23.8 months (95% CI, 11.1 to could not be estimated). Among patients previously treated with crizotinib or entrectinib, 59% (95% CI, 39 to 76) had an intracranial response (complete response in 34%), and 5 of 6 patients with a ROS1 G2032R mutation had a response. Among 481 patients with NSCLC treated with zidesamtinib at a daily dose of 100 mg, the most common adverse events were peripheral edema (in 40% of the patients, with grade ≥3 events in 1%) and an increased creatine kinase level (in 21%, with grade ≥3 events in 4%); 2% of the patients discontinued zidesamtinib owing to adverse events. CONCLUSIONS: Zidesamtinib had antitumor activity in TKI-pretreated ROS1 fusion-positive NSCLC, including activity against central nervous system metastases and disease with a ROS1 G2032R mutation. Adverse events were mainly low-grade. (Funded by Nuvalent; ARROS-1 ClinicalTrials.gov number, NCT05118789.).",
+    "journal": "N Engl J Med",
+    "pubdate": "2026-12-31",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
+    ],
+    "authors": "Alexander Drilon, Byoung Chul Cho, Jessica J Lin, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "Protein-Tyrosine Kinases",
+      "Female",
+      "Proto-Oncogene Proteins",
+      "Male",
+      "Protein Kinase Inhibitors",
+      "Middle Aged",
+      "Aged",
+      "Adult",
+      "Aged, 80 and over",
+      "Antineoplastic Agents",
+      "Tyrosine Kinase Inhibitors",
+      "Aminopyridines"
+    ],
+    "doi": "10.1056/NEJMoa2511031",
+    "source": "core",
+    "journal_if": 96.2,
+    "journal_quartile": "Q1",
+    "highlight_score": 115
+  },
+  {
+    "pmid": "42397316",
+    "title": "Single Percussive Ventilation Breath-hold Imaging and Delivery in Lung Tumor Stereotactic Ablative Radiation Therapy: Initial Observations From a Prospective Clinical Trial.",
+    "abstract": "PURPOSE: Tumor motion during respiration presents a challenge in delivering high-precision stereotactic ablative radiation therapy (SABR) for lung cancer. While inspiratory breath-hold techniques can minimize motion, they are often limited by the patients' ability to sustain prolonged breath-holds and the variability that comes with repeat breath-holds. We present the first-in-human demonstration of the feasibility and safety of percussive ventilation breath-hold (PVB) to eliminate the uncertainty of breath-hold reproducibility between confirmatory volumetric image guidance and delivery of lung tumor SABR by completing both within the same assisted breath-hold. Here, we report that 4 patients were successfully treated as initial observations from a prospective clinical trial of PVB-SABR. METHODS AND MATERIALS: Four patients with lung tumors were treated in a prospective, institutional review board-approved study in which they underwent an education and evaluation session to assess their tolerance for PVB, followed by treatment with PVB-SABR. RESULTS: All 4 patients successfully completed PVB-SABR. The mean PVB duration per fraction from the beginning of the final cone beam computed tomography image verification to the end of SABR delivery was 6 minutes 56 seconds in a single PVB. Within that time, the mean delivery time per fraction was 2 minutes 22 seconds and the mean duty cycle was 93.5%. CONCLUSIONS: These initial observations in a first prospective trial of PVB-SABR demonstrate the feasibility of PVB to enable completion of SABR delivery within the same effective breath-hold as confirmatory volumetric imaging, eliminating the uncertainty of interbreath-hold reproducibility.",
+    "journal": "Int J Radiat Oncol Biol Phys",
+    "pubdate": "2027-01-01",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial"
+    ],
+    "authors": "Wilson X Mai, Kelly Z Huang, Joyce Kuo, et al.",
+    "keywords": [
+      "Humans",
+      "Lung Neoplasms",
+      "Breath Holding",
+      "Radiosurgery",
+      "Prospective Studies",
+      "Feasibility Studies",
+      "Cone-Beam Computed Tomography",
+      "Male",
+      "Female",
+      "Aged",
+      "Radiotherapy, Image-Guided",
+      "Middle Aged",
+      "Reproducibility of Results",
+      "Movement",
+      "Time Factors"
+    ],
+    "doi": "10.1016/j.ijrobp.2026.05.034",
+    "source": "core",
+    "journal_if": 6.4,
+    "journal_quartile": "Q1",
+    "highlight_score": 60
+  },
+  {
+    "pmid": "42264097",
+    "title": "Low-Dose Stereotactic Body Radiation Therapy-Based Radiation Therapy Followed by Pembrolizumab and Chemotherapy for Potentially Resectable Non-Small Cell Lung Cancer: A Phase 1b Study.",
+    "abstract": "PURPOSE: Chemoradiation therapy is standard for unresectable stage III non-small cell lung cancer (NSCLC). This phase 1b study assessed the safety and surgical conversion of neoadjuvant low-dose stereotactic body radiation therapy (SBRT)-based radiation therapy followed by pembrolizumab and chemotherapy in patients with potentially resectable stage III NSCLC. METHODS AND MATERIALS: Patients deemed potentially resectable by the multidisciplinary team received neoadjuvant low-dose SBRT-based radiation therapy to the primary tumor (24 Gy for peripheral lesions and 12 Gy for central lesions) delivered in 3 fractions. Selective planning target volumes were applied to spare critical structures and optimize surgical safety. Two cycles of 100-mg pembrolizumab plus platinum-based chemotherapy followed. Surgical feasibility was evaluated by the second multidisciplinary team 4 to 6 weeks after neoadjuvant therapy. The primary endpoint was safety; secondary endpoints included pathological complete response, progression-free survival, and overall survival. RESULTS: Seventeen patients received neoadjuvant therapy, with no dose-limiting toxicities observed. Across the overall treatment course, grade 3 to 5 treatment-related adverse events were reported in 5 patients (29.4%), most commonly grade 3 leukopenia (2 patients, 11.8%), and included 1 grade 5 surgical event due to fatal pulmonary artery hemorrhage. Objective responses were noted in 16 patients (94.1%). Surgery was successfully conducted in 11 patients (64.7%), with 10 (90.9%) achieving R0 resection. Six patients (54.5%) achieved pathological complete response. At a median follow-up of 22.8 months (95% CI, 18.9-26.7), the median progression-free survival was 29.0 months (95% CI, 18.1-39.9), and median overall survival was 37.9 months (95%CI, 21.9-53.9). CONCLUSIONS: Neoadjuvant low-dose SBRT-based radiation therapy followed by pembrolizumab and chemotherapy is tolerable and demonstrates promising rates of surgical conversion and pathological response in patients with potentially resectable stage III NSCLC.",
+    "journal": "Int J Radiat Oncol Biol Phys",
+    "pubdate": "2027-01-01",
+    "pubtypes": [
+      "Journal Article",
+      "Clinical Trial, Phase I"
+    ],
+    "authors": "Xiangzhi Zhu, Lijun Zhao, Shuai Zhang, et al.",
+    "keywords": [
+      "Humans",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Antibodies, Monoclonal, Humanized",
+      "Lung Neoplasms",
+      "Radiosurgery",
+      "Female",
+      "Aged",
+      "Neoadjuvant Therapy",
+      "Male",
+      "Middle Aged",
+      "Pathologic Complete Response",
+      "Chemoradiotherapy",
+      "Radiotherapy Dosage",
+      "Antineoplastic Agents, Immunological",
+      "Antineoplastic Combined Chemotherapy Protocols"
+    ],
+    "doi": "10.1016/j.ijrobp.2026.05.055",
+    "source": "core",
+    "journal_if": 6.4,
+    "journal_quartile": "Q1",
+    "highlight_score": 60
+  },
+  {
+    "pmid": "43261562",
+    "title": "Association between lymph node sampling and the long-term development of new pulmonary nodules in patients with ground-glass opacity-predominant lung cancer.",
+    "abstract": "BACKGROUND: Lymph node sampling (LNS) appears unnecessary in early-stage lung cancer dominated by ground-glass opacity (GGO) as indicated by JCOG0802 and CALGB 140503 trials. This study investigated the long-term impact of LNS on risk of new pulmonary nodules development in patients with very early-stage lung cancer. METHODS: Five hundred and forty-one patientswith GGO-predominant lung cancer undergoing complete resection and diagnosed with adenocarcinoma in situ (AIS) at Shanghai Pulmonary Hospital [2012-2015] were included. Kaplan-Meier analysis compared the incidence of new pulmonary nodules between LNS (n=293) and non-LNS (n=248) groups, adjusting for demographics and clinical characteristics using Cox proportional hazard regression. Subgroup analyses were conducted based on extent of LNS (stations 10-14 and stations 2-14). RESULTS: With a median follow-up of 104 months [interquartile range (IQR), 100-110 months], the LNS group showed a higher incidence of new pulmonary nodules than controls [hazard ratio (HR), 1.71; 95% confidence interval (CI), 1.28-2.28]. Multivariate Cox analysis identified LNS as an independent factor for new pulmonary nodules (HR, 1.66; 95% CI: 1.22-2.26). The hazard of new pulmonary nodules increased from the third year onwards in LNS group compared to those without. Additionally, LNS of stations 2-14 (HR, 2.87; 95% CI: 1.79-4.61; Benjamini-Hochberg-adjusted P<0.001) was associated with a higher hazard of bilateral pulmonary nodules compared to those without. CONCLUSIONS: Further clarifying the long-term impact of LNS in GGO-predominant lung cancer,patients with LNS were more likely to develop new pulmonary nodules, particularly from the third postoperative year. These findings indicated the importance of lymph nodes in regional immune-surveillance, and necessitated precise management for GGO-predominant lung cancer.",
+    "journal": "Transl Lung Cancer Res",
+    "pubdate": "2026-12-30",
+    "pubtypes": [
+      "Journal Article"
+    ],
+    "authors": "Keyi Chen, Yanze Yin, Xinnan Xu, et al.",
+    "keywords": [
+      "Lymph node sampling (LNS)",
+      "ground-glass opacity (GGO)",
+      "lung cancer",
+      "pulmonary nodule"
+    ],
+    "doi": "",
+    "source": "core",
+    "journal_if": 4.0,
+    "journal_quartile": "Q2",
+    "highlight_score": 60
+  },
+  {
+    "pmid": "43110490",
+    "title": "Phase II study of BRAF inhibitor encorafenib in combination with MEK inhibitor binimetinib in patients with BRAFV600E-mutant metastatic non-small cell lung cancer (IFCT-1904 ENCO-BRAF study).",
+    "abstract": "BACKGROUND: BRAFV600E mutations occur in 2-3% of advanced non-small cell lung cancer (NSCLC). Encorafenib-binimetinib combination for BRAFV600E-mutant metastatic NSCLC, approved based on PHAROS trial, was prospectively evaluated in the IFCT-1904 ENCO-BRAF study (NCT04526782) in treatment-naïve and previously treated patients. METHODS: This open-label, multicenter, phase 2 trial enrolled patients with stage IV BRAFV600E-mutant NSCLC and ECOG PS 0-1 across 24 French centers. Patients received encorafenib 450 mg daily and binimetinib 45 mg twice daily in 28-day cycles. Cohort A included treatment-naïve patients; Cohort B included patients progressing after first-line therapy. The primary endpoint was investigator-assessed objective response rate (ORR). Secondary endpoints included duration of response (DOR), progression-free survival (PFS), overall survival (OS), safety, and quality of life (EQ-5D). RESULTS: Ninety-six patients were enrolled (64 treatment-naïve, 32 previously treated). ORR was 68.3% (95% CI, 56.8-79.7) in treatment-naïve and 61.3% (95% CI, 44.1-78.4) in previously treated patients. Median DOR was 14.8 and 9.3 months, respectively. Median PFS was 11.1 months (95% CI, 7.1-16.5) and 9.2 months (95% CI, 5.6-11.1). Median OS was 41.1 months (95% CI, 27.4-NR) and 35.7 months (95% CI, 14.7-NR). Treatment-related adverse events occurred in 92.2% and 93.8%, most commonly fatigue, nausea, and diarrhea, predominantly grade 1-2. EQ-5D was maintained or improved throughout treatment. CONCLUSIONS: Encorafenib-binimetinib demonstrated robust, durable antitumor activity with a favorable safety profile and preserved quality of life in BRAFV600E-mutant metastatic NSCLC, supporting its use as a standard therapeutic option in both treatment-naïve and previously treated patients.",
+    "journal": "Eur J Cancer",
+    "pubdate": "2027-01-01",
+    "pubtypes": [
+      "Journal Article",
+      "Multicenter Study",
+      "Clinical Trial, Phase II"
+    ],
+    "authors": "David Planchard, Charles Ricordel, Julien Mazieres, et al.",
+    "keywords": [
+      "Adult",
+      "Aged",
+      "Aged, 80 and over",
+      "Female",
+      "Humans",
+      "Male",
+      "Middle Aged",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Benzimidazoles",
+      "Carbamates",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Lung Neoplasms",
+      "Mutation",
+      "Progression-Free Survival",
+      "Protein Kinase Inhibitors"
+    ],
+    "doi": "10.1016/j.ejca.2026.118195",
+    "source": "core",
+    "journal_if": 8.4,
+    "journal_quartile": "Q2",
+    "highlight_score": 55
+  }
+]
